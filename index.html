@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Mahasiswa Baru</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>FORM PENDAFTARAN MAHASISWA BARU</h2>
+
+    <div id="formContainer">
+
+        <form id="formPendaftaran" enctype="multipart/form-data">
+
+            <label>NIM</label>
+            <input type="text" id="nim" name="nim">
+            <small class="error" id="errNim"></small>
+
+            <label>Nama Lengkap</label>
+            <input type="text" id="nama" name="nama">
+            <small class="error" id="errNama"></small>
+
+            <label>Email</label>
+            <input type="email" id="email" name="email">
+            <small class="error" id="errEmail"></small>
+
+            <label>Nomor HP</label>
+            <input type="text" id="hp" name="hp">
+            <small class="error" id="errHp"></small>
+
+            <label>Jenis Kelamin</label>
+
+            <div class="radio-group">
+                <label>
+                    <input type="radio" name="jk" value="Laki-laki">
+                    Laki-laki
+                </label>
+
+                <label>
+                    <input type="radio" name="jk" value="Perempuan">
+                    Perempuan
+                </label>
+            </div>
+
+            <small class="error" id="errJk"></small>
+
+            <label>Program Studi</label>
+
+            <select id="prodi" name="prodi">
+                <option value="">Pilih Program Studi</option>
+                <option value="Manajemen Informatika">Manajemen Informatika</option>
+                <option value="Teknik Informatika">Teknik Informatika</option>
+                <option value="Akuntansi">Akuntansi</option>
+                <option value="Administrasi Bisnis">Administrasi Bisnis</option>
+            </select>
+
+            <small class="error" id="errProdi"></small>
+
+            <label>Alamat</label>
+
+            <textarea id="alamat" name="alamat"></textarea>
+
+            <small class="error" id="errAlamat"></small>
+
+            <label>Pas Foto</label>
+
+            <input type="file"
+                   id="foto"
+                   name="foto"
+                   accept=".jpg,.jpeg,.png">
+
+            <small class="error" id="errFoto"></small>
+
+            <img id="preview" src="" alt="Preview Foto">
+
+            <br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
+        </form>
+
+    </div>
+
+    <div id="cardData">
+
+        <h3>Data Pendaftaran</h3>
+
+        <img id="fotoCard" src="" alt="Foto Mahasiswa">
+
+        <p><b>NIM :</b> <span id="cNim"></span></p>
+        <p><b>Nama :</b> <span id="cNama"></span></p>
+        <p><b>Email :</b> <span id="cEmail"></span></p>
+        <p><b>No HP :</b> <span id="cHp"></span></p>
+        <p><b>Jenis Kelamin :</b> <span id="cJk"></span></p>
+        <p><b>Program Studi :</b> <span id="cProdi"></span></p>
+        <p><b>Alamat :</b> <span id="cAlamat"></span></p>
+
+        <button type="button" id="editBtn">
+            Edit Data
+        </button>
+
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

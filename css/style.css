@@ -1,0 +1,57 @@
+body{
+    font-family: Arial;
+    background:#f4f4f4;
+}
+
+.container{
+    width:700px;
+    margin:auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+
+label{
+    display:block;
+    margin-top:10px;
+}
+
+input,select,textarea{
+    width:100%;
+    padding:10px;
+}
+
+.radio-group input{
+    width:auto;
+}
+
+button{
+    margin-top:15px;
+    padding:10px 20px;
+}
+
+.error{
+    color:red;
+    display:block;
+}
+
+#preview{
+    width:120px;
+    height:150px;
+    margin-top:10px;
+    display:none;
+}
+
+#cardData{
+    display:none;
+    border:1px solid #ddd;
+    padding:20px;
+    margin-top:20px;
+    border-radius:10px;
+    background:#fafafa;
+}
+
+#fotoCard{
+    width:150px;
+    height:180px;
+}
